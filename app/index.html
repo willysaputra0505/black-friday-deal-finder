@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Deal Beacon — Black Friday Deal Finder</title>
+<meta name="description" content="Real Black Friday and Cyber Monday deals, each price checked on 28 Nov 2026, with search and filters by category, store and discount.">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='7' fill='%232b0a3d'/%3E%3Ctext x='16' y='22' font-size='18' text-anchor='middle' fill='%23ffb703'%3E$%3C/text%3E%3C/svg%3E">
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<header class="hero">
+  <h1>Deal <span class="beacon">Beacon</span></h1>
+  <p class="tagline">Real Black Friday &amp; Cyber Monday deals — every price checked today, with an honest verdict on each one.</p>
+  <div class="stats">
+    <span class="stat">40 deals checked</span>
+    <span class="stat">4 stores</span>
+    <span class="stat">7 categories</span>
+    <span class="stat">Prices checked 28 Nov 2026</span>
+  </div>
+</header>
+
+<main>
+  <div class="controls" id="controls">
+    <label class="grow">Search
+      <input type="search" id="search" placeholder="Try “airpods”, “lego”, “dyson”…">
+    </label>
+    <label>Category
+      <select id="category">
+        <option value="all">All categories</option>
+      </select>
+    </label>
+    <label>Store
+      <select id="store">
+        <option value="all">All stores</option>
+      </select>
+    </label>
+    <label>Min. discount
+      <select id="min-discount">
+        <option value="0">Any discount</option>
+        <option value="20">20% off or more</option>
+        <option value="30">30% off or more</option>
+        <option value="40">40% off or more</option>
+        <option value="50">50% off or more</option>
+      </select>
+    </label>
+    <label>Sort by
+      <select id="sort">
+        <option value="discount">Best discount first</option>
+        <option value="saving">Biggest saving first</option>
+        <option value="priceAsc">Lowest price first</option>
+        <option value="priceDesc">Highest price first</option>
+      </select>
+    </label>
+    <label class="check"><input type="checkbox" id="new-low-only"> New lows only</label>
+  </div>
+
+  <p id="count-line"></p>
+  <div id="grid"></div>
+</main>
+
+<footer>
+  <h2>How these deals were checked</h2>
+  <p id="checked-note"></p>
+  <p>Sources: The Shortcut (Black Friday deals, prices checked Fri 27 Nov 2026) and Popular Science (Amazon Black Friday deals, updated 24 Nov 2026). Prices are in US dollars, as listed at the linked store. A “New low” means the lowest price seen for that product; “Strong deal” is a deep cut worth acting on; “Routine sale” is a real discount, but small or easy to match elsewhere.</p>
+  <p>Deal Beacon is an independent finder and is not affiliated with Amazon, Best Buy, Walmart or Target.</p>
+</footer>
+
+<script type="module" src="app.js"></script>
+</body>
+</html>
